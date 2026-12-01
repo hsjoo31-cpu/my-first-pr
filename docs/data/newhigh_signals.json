@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-24 20:42 KST",
- "data_last_date": "2026-11-20",
- "complete_week": "2026-11-20",
+ "updated_at": "2026-12-01 13:21 KST",
+ "data_last_date": "2026-11-27",
+ "complete_week": "2026-11-27",
  "params": {
   "amt_rank": 10,
   "cap_lo": 30,
@@ -18,30 +18,30 @@
    "name": "삼성E&A",
    "entry_date": "2026-11-13",
    "entry_price": 68800.0,
-   "current_price": 60300.0,
-   "current_ret": -12.35,
+   "current_price": 58600.0,
+   "current_ret": -14.83,
    "stop_price": 48160,
    "target1_price": 99760,
    "target2_price": 130720,
    "partial_done": false,
    "partial_date": null,
    "expiry_date": "2027-02-13",
-   "days_left": 85
+   "days_left": 78
   },
   {
    "code": "180640",
    "name": "한진칼",
    "entry_date": "2026-11-06",
    "entry_price": 196100.0,
-   "current_price": 236000.0,
-   "current_ret": 20.35,
+   "current_price": 252500.0,
+   "current_ret": 28.76,
    "stop_price": 137270,
    "target1_price": 284345,
    "target2_price": 372590,
    "partial_done": false,
    "partial_date": null,
    "expiry_date": "2027-02-06",
-   "days_left": 78
+   "days_left": 71
   }
  ],
  "closed": [
